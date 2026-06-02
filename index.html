@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دكتور أحمد محمود</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="body">
+
+<section class="container">
+
+    <div class="bigheader">
+
+        <header>
+
+            <nav id="ul">
+                <div class="logo">
+                    <a onclick="Home()">احجز الآن</a>
+                </div>
+
+                <ul>
+                    <div class="home">
+                        <li><a onclick="Home()" id="home">الرئيسية</a></li>
+                        <li><a onclick="Reviews()" id="reviews">التقييمات</a></li>
+                    </div>
+
+                    <div class="sev">
+                        <li><a onclick="Services()" id="services">الخدمات</a></li>
+                        <li><a onclick="Contact()" id="contact">تواصل معنا</a></li>
+                    </div>
+                </ul>
+            </nav>
+
+            <article class="text">
+
+                <div class="word">
+
+                    <div class="words">
+                        <h1>دكتور: أحمد محمود</h1>
+                        <h3>أخصائي جلدية وتجميل وعلاج بالليزر</h3>
+                        <p>
+                            نقدم لك أفضل خدمات العناية بالبشرة باستخدام أحدث التقنيات الطبية
+                            وبأعلى معايير الجودة.
+                        </p>
+                    </div>
+
+                    <div class="btn">
+                        <button onclick="Contact()" id="book">احجز الآن</button>
+
+                        <a href="https://wa.me/201113385257?text=مرحبا%20دكتور%20أحتاج%20استشارة" target="_blank">
+                            <button id="whats">
+                                <i class="fa-brands fa-whatsapp"></i>
+                                واتساب
+                            </button>
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="image">
+                    <img src="simple docrtor.png" alt="صورة الدكتور">
+                </div>
+
+            </article>
+
+        </header>
+
+        <!-- الخدمات -->
+        <section class="service">
+            <h2>خدماتنا</h2>
+
+            <ul>
+                <li>
+                    <button><i class="fa-solid fa-stethoscope"></i></button>
+                    <p>فحص طبي</p>
+                </li>
+
+                <li>
+                    <button><i class="fa-solid fa-calendar-days"></i></button>
+                    <p>حجز مواعيد</p>
+                </li>
+
+                <li>
+                    <button><i class="fa-solid fa-truck-medical"></i></button>
+                    <p>خدمات طوارئ</p>
+                </li>
+
+                <li>
+                    <button><i class="fa-solid fa-hand-sparkles"></i></button>
+                    <p>عناية بالبشرة</p>
+                </li>
+
+                <li>
+                    <button><i class="fa-solid fa-baby"></i></button>
+                    <p>عناية أطفال</p>
+                </li>
+            </ul>
+        </section>
+
+    </div>
+
+    <!-- التقييمات -->
+    <div class="sick">
+
+        <h2 class="section-title">آراء المرضى</h2>
+
+        <div class="cont-senten">
+
+            <div class="senten hidden">
+                <div class="user">
+                    <div class="avatar"></div>
+                    <h3>سارة محمود</h3>
+                </div>
+                <p>تجربة ممتازة جدًا، التعامل راقي والنتيجة أفضل من المتوقع.</p>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+            </div>
+
+            <div class="senten hidden">
+                <div class="user">
+                    <div class="avatar"></div>
+                    <h3>محمد علي</h3>
+                </div>
+                <p>الدكتور شرح كل خطوة بهدوء والألم كان بسيط جدًا.</p>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+            </div>
+
+            <div class="senten hidden">
+                <div class="user">
+                    <div class="avatar"></div>
+                    <h3>أحمد حسن</h3>
+                </div>
+                <p>المكان نظيف جدًا والخدمة احترافية، أنصح به بشدة.</p>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- تقييم -->
+    <!-- <div class="opinion">
+        <h2>قيّمنا</h2>
+
+        <input type="text" id="inp" placeholder="اكتب اسمك">
+        <textarea id="rating" placeholder="اكتب رأيك"></textarea>
+
+        <div class="rating">
+            <i class="fa-solid fa-star star"></i>
+            <i class="fa-solid fa-star star"></i>
+            <i class="fa-solid fa-star star"></i>
+            <i class="fa-solid fa-star star"></i>
+            <i class="fa-solid fa-star star"></i>
+        </div>
+
+        <button onclick="read()">إرسال التقييم</button>
+    </div> -->
+
+    <!-- تواصل -->
+    <div class="contact">
+
+        <div class="string">
+            <ul>
+
+                <li>
+                    <button><i class="fa-regular fa-clock"></i></button>
+                    <div class="inf">
+                        <p>ساعات العمل</p>
+                        <p>من 10 صباحًا إلى 8 مساءً</p>
+                    </div>
+                </li>
+
+                <li>
+                    <button><i class="fa-solid fa-location-dot"></i></button>
+                    <div class="inf">
+                        <p>العنوان</p>
+                        <p>القاهرة - حلوان</p>
+                    </div>
+                </li>
+
+                <li>
+                    <button><i class="fa-solid fa-phone"></i></button>
+                    <div class="inf">
+                        <p>تواصل معنا</p>
+                        <p>01113385859</p>
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+
+        <div class="location">
+            <img src="Location.jpg" alt="الموقع">
+        </div>
+
+    </div>
+
+    <!-- الفوتر -->
+    <footer>
+        <p>جميع الحقوق محفوظة © 2025</p>
+
+        <div class="icons">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-whatsapp"></i>
+            <i class="fa-brands fa-facebook-messenger"></i>
+            <i class="fa-brands fa-twitter"></i>
+        </div>
+    </footer>
+
+</section>
+
+<script src="main.js"></script>
+</body>
+</html>

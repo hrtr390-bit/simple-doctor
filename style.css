@@ -1,0 +1,547 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:  sans-serif;
+}
+a{
+    cursor: pointer;
+}
+body{
+    overflow-x: hidden;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    min-width: 100%;
+    padding-top: 70px;
+    position: relative;
+}
+.container{
+    min-width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    min-height: 100vh;
+    justify-content: space-between;
+}
+.bigheader{
+    width: 100%;
+    background-color: rgb(215, 246, 253);
+    background-position:cover ;
+
+
+}
+header{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    height: 70vh;
+    background: linear-gradient(rgb(147, 202, 253),rgb(244, 251, 255));
+    justify-content: space-evenly;
+    position: relative;
+    border-radius: 0 0 50% 50%;
+}
+
+
+
+a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size:19px;
+    transition: .2s;
+    text-transform: capitalize;
+}
+
+ul li a:hover,.logo a{
+    padding: 5px 10px;
+    background-color: rgb(0, 102, 255);
+    border-radius: 10px;
+    color: white;
+}
+nav{
+    position: fixed;
+    top: 0;
+}
+ ul li a:active, a:active{
+    background: transparent;
+    border: 2px solid rgb(0, 102, 255);
+    color: black;
+} 
+.text{
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+.word{
+    max-width: 50%;
+}
+
+.image{
+    width: 50%;
+    max-width: 300px;
+    position: relative;
+    flex: 1;
+    overflow: hidden;
+    border-radius: 0 0 50% 50%;
+    background:linear-gradient(transparent 80%,rgb(43, 70, 226)) ;
+}
+img{
+    width:90%;
+    position: relative;
+    z-index: 5;
+    
+    border-radius: 100px 20px 80px 2px;
+}
+.btn{
+    display: flex;
+    width: 100%;
+    
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 10px;
+}
+.btn button{
+    padding: 5px 10px;
+    border-radius: 10px 0px 10px 0px ;
+    background-color: rgb(0, 102, 255);
+    color:white ;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+.btn  button:last-child{
+    background-color: green;
+    
+}
+.btn  button i{
+    font-size: 18px;
+    padding: 0;
+}
+button:active{
+transform: scale(.9);
+
+}
+.service i:hover{
+    font-size: 23px;
+}
+h1{
+    letter-spacing: 2px;
+    margin: 5px 0;
+    text-transform: capitalize;
+}
+h3,h2{
+    letter-spacing: 1.5px;
+    margin: 2px 0;
+    text-transform: capitalize;
+}
+p{
+    word-spacing: 3px;
+}
+#sick{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    overflow-X: auto;
+    overflow-y: hidden;
+
+    width: 100%;
+    padding: 10px;
+    
+    
+
+}
+
+.parent{
+    background-color: rgb(213, 236, 255);
+    margin: 20px;
+    border-radius: 50px;
+    width: 90%;
+}
+.parent h2{
+    text-align: center;
+    margin-top:10px ;
+}
+.messages{
+    margin:10px 10px ;
+    background-color: rgb(239, 246, 252);
+    border: 1px solid;
+    display: flex;
+    flex-direction: column;
+    max-width: 250px;
+    min-width: 250px;
+    justify-content: space-evenly;
+    border-radius: 20px 0 20px 0;
+}
+.messages h3{
+    text-decoration: underline ;
+    text-align: center;
+}
+.service{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+.service ul{
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    margin: 10px 0;
+    text-align: center;
+    flex-wrap: wrap;
+    align-items: center;
+
+}
+.service ul li button,.string ul li button{
+    border-radius: 50%;
+    border: none;
+
+}
+i {
+    padding: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+.contact{
+    min-width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+    margin: 20px 0;
+    background-color: rgb(198, 227, 248);
+    border-radius: 50px;
+    
+}
+.home,.sev{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    width: 70%;
+}
+.location{
+    width: 200px;
+    margin: 5px 0;
+}
+.location img{
+    width: 100%;
+    border-radius: 20px;
+}
+.string{
+    width: 70%;
+}
+.string ul{
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    flex-wrap: wrap;
+}
+footer{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(0, 0, 255);
+}
+.con-rating{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.opinion{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    background-color: rgb(198, 227, 248);
+    width: 90%;
+    min-height: 30vh;
+    align-items: center;
+    border-radius: 50px;
+}
+.opinion input ,.opinion textarea{
+    width: 80%;
+    border-radius: 10px;
+    padding: 10px;
+    border: none;
+    margin: 5px 0;
+}
+.opinion textarea{
+    height: 100px;
+    
+    padding: 5px;
+}
+.opinion button{
+    padding: 7px 20px;
+    border-radius: 7px;
+    margin: 5px 0;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.opinion button:active{
+    
+    transform: scale(.9);
+}
+@media screen  and (max-width:650px) {
+    .image{
+        max-width: 200px;
+    }
+    .contact{
+        flex-direction: column;
+        justify-content: space-evenly;
+        height: fit-content;
+    }
+    .string{
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .contact .location{
+        width: 300px;
+    }
+    header ul {
+        justify-content: space-around;
+        align-items: center;
+        
+        width: 100%;
+    }
+    .logo{
+        width: 100%;
+        display: flex;
+            
+        align-items: center;
+        justify-content: center;
+    }
+}
+.sick{
+    background: #e8f4ff;
+    padding: 30px 10px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.section-title{
+    color: #0b3d91;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+
+.cont-senten{
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding: 10px;
+    scroll-behavior: smooth;
+}
+
+/* card */
+.senten{
+    min-width: 280px;
+    background: linear-gradient(145deg, #ffffff, #d9ecff);
+    border: 1px solid #b3d9ff;
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 0 8px 20px rgba(0, 90, 180, 0.15);
+    transition: 0.3s;
+} 
+
+/* hover effect */
+.senten:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 90, 180, 0.25);
+} 
+
+/* user */
+ .user{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.avatar{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(blue, #6ec1ff);
+} 
+
+
+.senten h3{
+    color: #0b3d91;
+    font-size: 15px;
+}
+
+.senten p{
+    font-size: 13px;
+    color: #333;
+    line-height: 1.5;
+} 
+
+/* stars */
+ .stars{
+    margin-top: 10px;
+    color: #1e90ff;
+    font-size: 14px;
+} 
+
+/* =======================
+   BASE
+=======================
+
+/* ====== REVIEWS FIX (HORIZONTAL SCROLL) ====== */
+
+.cont-senten{
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 15px;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+}
+
+/* يخلي الكروت تمشي بسلاسة */
+.senten{
+    scroll-snap-align: center;
+    flex: 0 0 auto;
+}
+
+/* تحسين السكرول */
+.cont-senten::-webkit-scrollbar{
+    height: 8px;
+}
+
+.cont-senten::-webkit-scrollbar-track{
+    background: #d9ecff;
+    border-radius: 20px;
+}
+
+.cont-senten::-webkit-scrollbar-thumb{
+    background: linear-gradient(90deg,#1e88e5,#64b5f6);
+    border-radius: 20px;
+}
+i{
+    color: #1e88e5;
+    transition: 0.3s ease;
+}
+i:hover{
+    transform: scale(1.2) rotate(5deg);
+    color: #1565c0;
+}
+.senten{
+    animation: fadeCard 0.6s ease;
+}
+
+@keyframes fadeCard{
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@media (max-width: 600px){
+    .senten{
+        min-width: 240px;
+    }
+
+    .cont-senten{
+        padding: 10px;
+    }
+}
+.sick{
+    width: 100%;
+    overflow: hidden; /* مهم عشان يمنع أي خروج برا */
+}
+
+.cont-senten{
+    display: flex;
+    gap: 15px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    flex-wrap: nowrap;   /* مهم جداً */
+    -webkit-overflow-scrolling: touch; /* سكرول ناعم للموبايل */
+
+    scroll-snap-type: x mandatory; /* شكل احترافي في السحب */
+    padding: 10px;
+}
+
+/* الكروت */
+.senten{
+    flex: 0 0 auto;   /* أهم سطر */
+    scroll-snap-align: center;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px 15px;
+    background: rgb(255, 255, 255);
+    flex-wrap: wrap; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+nav ul{
+    display: flex;
+    flex: 1;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.home,
+.sev{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    flex: 1;
+    justify-content: space-evenly;
+    align-items: center;
+}
+ul{
+    list-style: none;
+}
+@media screen and (max-width: 650px){
+
+    nav{
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        background: rgba(255, 255, 255, 0.568);
+    }
+
+    nav ul{
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .home,.sev{
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+    }
+
+    a{
+        font-size: 16px;
+        padding: 5px 10px;
+    }
+}
+body{
+    overflow-x: hidden;
+}
